@@ -1,5 +1,7 @@
 # Library AI
 
+Agent 请先阅读[治理入口与接入实验范围](GOVERNANCE.md)。
+
 Sprint 0 的 Koha 开发环境基线。此分支记录上游版本和镜像准备流程，尚无自研业务实现。原始实验记录由项目维护者在本地保管。
 
 - [上游版本与镜像](upstream/README.md)
