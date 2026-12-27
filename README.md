@@ -1,6 +1,6 @@
 # Library AI
 
-Agent 请先阅读[治理入口与接入实验范围](GOVERNANCE.md)。
+Agent 请先核实仓库身份，阅读[治理入口](GOVERNANCE.md)与[发布指令](AGENTS.md)。发布副本与内部项目分别核验。
 
 Sprint 0 的 Koha 开发环境基线。此分支记录上游版本和镜像准备流程，尚无自研业务实现。原始实验记录由项目维护者在本地保管。
 
